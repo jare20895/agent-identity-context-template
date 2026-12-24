@@ -1,0 +1,14 @@
+{
+  "user": {"id": "usr_5e90", "email": "pat.example@example.org", "roles": ["viewer"]},
+  "session": {
+    "id": "ses_a7d1",
+    "started_at": "2026-10-22T09:00:00Z",
+    "expires_at": "2026-10-22T08:00:00Z",
+    "notes": "Caller said to call +1 555 010 0199 back"
+  },
+  "delegation": {
+    "delegated_by": "usr_5e90",
+    "delegate": "agent_helper",
+    "scopes": ["*"]
+  }
+}

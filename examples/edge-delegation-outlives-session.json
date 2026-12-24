@@ -1,0 +1,14 @@
+{
+  "user": {"id": "usr_0c12", "roles": ["admin"]},
+  "session": {
+    "id": "ses_2d44",
+    "started_at": "2026-10-22T09:00:00Z",
+    "expires_at": "2026-10-22T10:00:00Z"
+  },
+  "delegation": {
+    "delegated_by": "usr_0c12",
+    "delegate": "agent_ticket_triage",
+    "scopes": ["tickets:read"],
+    "expires_at": "2026-10-23T09:00:00Z"
+  }
+}
